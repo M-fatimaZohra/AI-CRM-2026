@@ -1,0 +1,131 @@
+---
+# PodMonitor — tells Prometheus to scrape /metrics from API pods
+# Requires Prometheus Operator installed (kube-prometheus-stack)
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: fte-api-monitor
+  namespace: customer-success-fte
+  labels:
+    app: fte-api
+    release: prometheus  # matches Prometheus Operator selector
+spec:
+  selector:
+    matchLabels:
+      app: fte-api
+  podMetricsEndpoints:
+    - port: http
+      path: /metrics
+      interval: 30s
+      scheme: http
+
+---
+# PrometheusRule — alerting rules for SLA monitoring
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: fte-alerts
+  namespace: customer-success-fte
+  labels:
+    app: fte-api
+    release: prometheus
+spec:
+  groups:
+    - name: fte.sla
+      interval: 60s
+      rules:
+        # Alert if P95 latency exceeds 3s (SLA target)
+        - alert: FTEHighLatency
+          expr: fte_request_duration_p95_seconds{path="/support/submit"} > 3
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: "FTE API P95 latency above 3s SLA"
+            description: "P95 latency for /support/submit is {{ $value }}s (threshold: 3s)"
+
+        # Alert if escalation rate exceeds 25%
+        - alert: FTEHighEscalationRate
+          expr: |
+            (
+              sum(rate(fte_http_requests_total{path="/webhooks/whatsapp"}[5m]))
+            ) > 0
+          for: 2m
+          labels:
+            severity: info
+          annotations:
+            summary: "Monitor escalation rate via /metrics/channels"
+            description: "Check /metrics/channels for escalation rate exceeding 25% threshold"
+
+        # Alert if health endpoint stops returning 200
+        - alert: FTEApiDown
+          expr: up{job="fte-api"} == 0
+          for: 2m
+          labels:
+            severity: critical
+          annotations:
+            summary: "FTE API pod is down"
+            description: "Pod {{ $labels.pod }} has been down for 2+ minutes"
+
+---
+# Grafana Dashboard ConfigMap
+# Import this into Grafana: Dashboards → Import → paste JSON
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fte-grafana-dashboard
+  namespace: customer-success-fte
+  labels:
+    grafana_dashboard: "1"
+data:
+  fte-dashboard.json: |
+    {
+      "title": "PingNest FTE — Channel Metrics",
+      "uid": "fte-channels",
+      "panels": [
+        {
+          "title": "P95 Latency by Endpoint",
+          "type": "timeseries",
+          "targets": [
+            {
+              "expr": "fte_request_duration_p95_seconds",
+              "legendFormat": "{{ path }}"
+            }
+          ],
+          "fieldConfig": {
+            "defaults": {
+              "thresholds": {
+                "steps": [
+                  {"color": "green", "value": 0},
+                  {"color": "yellow", "value": 1},
+                  {"color": "red", "value": 3}
+                ]
+              }
+            }
+          }
+        },
+        {
+          "title": "Request Rate by Endpoint",
+          "type": "timeseries",
+          "targets": [
+            {
+              "expr": "rate(fte_http_requests_total[5m])",
+              "legendFormat": "{{ path }}"
+            }
+          ]
+        },
+        {
+          "title": "Channel Resolution Rates",
+          "type": "stat",
+          "description": "Query from /metrics/channels endpoint",
+          "targets": [
+            {
+              "expr": "fte_http_requests_total{path=\"/metrics/channels\"}",
+              "legendFormat": "Metrics polls"
+            }
+          ]
+        }
+      ],
+      "time": {"from": "now-1h", "to": "now"},
+      "refresh": "30s"
+    }

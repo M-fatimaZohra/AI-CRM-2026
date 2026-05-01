@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: customer-success-fte
+  labels:
+    app.kubernetes.io/name: pingnest-fte
+    app.kubernetes.io/part-of: crm-fte-saas

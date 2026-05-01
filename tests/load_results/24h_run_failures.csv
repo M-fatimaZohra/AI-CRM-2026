@@ -1,0 +1,7 @@
+Method,Name,Error,Occurrences
+POST,POST /webhooks/whatsapp/status,CatchResponseError('Status callback failed: 0'),6
+POST,POST /support/submit [cross-channel],CatchResponseError('Submit failed: 0'),3
+GET,GET /support/ticket/{id},CatchResponseError('Unexpected poll status: 0'),2
+POST,POST /support/submit,CatchResponseError('Submit failed: 0'),14
+POST,POST /webhooks/whatsapp,CatchResponseError('WhatsApp webhook failed: 0'),2
+POST,POST /webhooks/gmail,CatchResponseError('Gmail webhook failed: 0'),6

@@ -1,0 +1,1548 @@
+[
+  {
+    "ticket_id": "T001",
+    "channel": "email",
+    "customer_email": "alex.morgan@freelance.io",
+    "customer_name": "Alex Morgan",
+    "plan": "Pro",
+    "subject": "Gmail not syncing new emails",
+    "message": "Hi, my Gmail stopped showing new messages in PingNest about 2 hours ago. Everything was working fine before. I have a client pitch tomorrow and need this working urgently. Please help.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Gmail OAuth token likely expired. Instruct to reconnect Gmail in Settings \u00e2\u2020\u2019 Integrations \u00e2\u2020\u2019 Gmail \u00e2\u2020\u2019 Reconnect.",
+    "sentiment_score": 0.45,
+    "escalate": false,
+    "tags": [
+      "gmail",
+      "sync",
+      "integration"
+    ]
+  },
+  {
+    "ticket_id": "T002",
+    "channel": "whatsapp",
+    "customer_phone": "+923001234567",
+    "customer_name": "Fatima Sheikh",
+    "plan": "Free",
+    "message": "my messages showing twice. why?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "De-duplication learning period. Instruct to click duplicate \u00e2\u2020\u2019 Mark as Duplicate to train the AI.",
+    "sentiment_score": 0.55,
+    "escalate": false,
+    "tags": [
+      "duplicates",
+      "deduplication"
+    ]
+  },
+  {
+    "ticket_id": "T003",
+    "channel": "web_form",
+    "customer_email": "james.t@acme-agency.com",
+    "customer_name": "James Torres",
+    "plan": "Business",
+    "subject": "How to invite team members?",
+    "message": "We just upgraded to Business plan and I need to add 5 team members. Where do I do this?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 Team \u00e2\u2020\u2019 Invite Members \u00e2\u2020\u2019 enter email \u00e2\u2020\u2019 assign role.",
+    "sentiment_score": 0.8,
+    "escalate": false,
+    "tags": [
+      "team",
+      "business-plan",
+      "onboarding"
+    ]
+  },
+  {
+    "ticket_id": "T004",
+    "channel": "email",
+    "customer_email": "sara.k@onlineshop.pk",
+    "customer_name": "Sara Khan",
+    "plan": "Pro",
+    "subject": "Refund request - charged twice",
+    "message": "Hello, I was charged twice for my Pro subscription this month. I see two charges of $12 on my credit card on April 1st and April 3rd. I would like a full refund for the duplicate charge. Please resolve this ASAP.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "refund_request",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.35,
+    "escalate": true,
+    "tags": [
+      "billing",
+      "refund",
+      "duplicate-charge"
+    ]
+  },
+  {
+    "ticket_id": "T005",
+    "channel": "whatsapp",
+    "customer_phone": "+14085559871",
+    "customer_name": "Mike Davis",
+    "plan": "Pro",
+    "message": "human please",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "human_requested",
+    "sentiment_score": 0.5,
+    "escalate": true,
+    "tags": [
+      "human-requested"
+    ]
+  },
+  {
+    "ticket_id": "T006",
+    "channel": "email",
+    "customer_email": "dev.rahul@startup.in",
+    "customer_name": "Rahul Sharma",
+    "plan": "Business",
+    "subject": "API access - how to get API key?",
+    "message": "Hi, we're on the Business plan and want to integrate PingNest with our internal dashboard via the API. How do we get an API key and where's the API documentation?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 API Access \u00e2\u2020\u2019 Generate API Key. Docs at developers.pingnest.io.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "api",
+      "business-plan",
+      "integration"
+    ]
+  },
+  {
+    "ticket_id": "T007",
+    "channel": "whatsapp",
+    "customer_phone": "+923215556789",
+    "customer_name": "Omar Farooq",
+    "plan": "Free",
+    "message": "how do i connect gmail",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 Integrations \u00e2\u2020\u2019 Gmail \u00e2\u2020\u2019 Connect Gmail \u00e2\u2020\u2019 sign in with Google.",
+    "sentiment_score": 0.7,
+    "escalate": false,
+    "tags": [
+      "gmail",
+      "setup",
+      "onboarding"
+    ]
+  },
+  {
+    "ticket_id": "T008",
+    "channel": "web_form",
+    "customer_email": "legal@bigcorp.com",
+    "customer_name": "Legal Department",
+    "plan": "Business",
+    "subject": "Data processing agreement required",
+    "message": "We are evaluating PingNest for enterprise use. Our legal team requires a Data Processing Agreement (DPA) and we need to understand your GDPR compliance posture before proceeding. Please connect us with your legal department.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "legal_threat",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.6,
+    "escalate": true,
+    "tags": [
+      "legal",
+      "gdpr",
+      "enterprise",
+      "dpa"
+    ]
+  },
+  {
+    "ticket_id": "T009",
+    "channel": "email",
+    "customer_email": "angry.user@gmail.com",
+    "customer_name": "Tom Wilson",
+    "plan": "Pro",
+    "subject": "YOUR APP LOST MY MESSAGES",
+    "message": "I CANNOT BELIEVE THIS. YOUR APP DELETED AN ENTIRE WEEK OF MY CLIENT MESSAGES. I HAD IMPORTANT CONVERSATIONS THERE AND NOW THEY ARE GONE. THIS IS COMPLETELY UNACCEPTABLE AND I AM FURIOUS. I NEED THOSE MESSAGES BACK NOW!!!",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "negative_sentiment",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.05,
+    "escalate": true,
+    "tags": [
+      "data-loss",
+      "angry",
+      "urgent"
+    ]
+  },
+  {
+    "ticket_id": "T010",
+    "channel": "whatsapp",
+    "customer_phone": "+447911123456",
+    "customer_name": "Emily Clarke",
+    "plan": "Pro",
+    "message": "notifications stopped working on my iphone. was fine yesterday",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check iOS Background App Refresh for PingNest. Also check DND settings. If still broken, log out and back in to refresh push token.",
+    "sentiment_score": 0.5,
+    "escalate": false,
+    "tags": [
+      "notifications",
+      "ios",
+      "mobile"
+    ]
+  },
+  {
+    "ticket_id": "T011",
+    "channel": "email",
+    "customer_email": "priya.v@consultancy.co",
+    "customer_name": "Priya Verma",
+    "plan": "Business",
+    "subject": "Cross-channel message thread showing wrong contact",
+    "message": "Hi Support, I have a client named John Smith who contacted me via Gmail and separately via WhatsApp. PingNest is showing them as two different people. How do I merge these into one profile?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Contacts \u00e2\u2020\u2019 search John Smith \u00e2\u2020\u2019 select both profiles \u00e2\u2020\u2019 Merge Contacts \u00e2\u2020\u2019 choose primary.",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "contact-merge",
+      "cross-channel",
+      "identity"
+    ]
+  },
+  {
+    "ticket_id": "T012",
+    "channel": "whatsapp",
+    "customer_phone": "+12125550143",
+    "customer_name": "Carlos Diaz",
+    "plan": "Free",
+    "message": "how much does pro cost",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "pricing_inquiry",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.7,
+    "escalate": true,
+    "tags": [
+      "pricing",
+      "upgrade"
+    ]
+  },
+  {
+    "ticket_id": "T013",
+    "channel": "web_form",
+    "customer_email": "nadia.b@mediahouse.ae",
+    "customer_name": "Nadia Bakr",
+    "plan": "Pro",
+    "subject": "Slack integration not showing in my account",
+    "message": "I signed up to try the Slack integration but I can't find it in Settings \u00e2\u2020\u2019 Integrations. Where is it?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Slack is currently in Beta. It may be available as a beta opt-in. Known issue: Slack DMs not syncing for Enterprise Grid accounts.",
+    "sentiment_score": 0.6,
+    "escalate": false,
+    "tags": [
+      "slack",
+      "integration",
+      "beta"
+    ]
+  },
+  {
+    "ticket_id": "T014",
+    "channel": "email",
+    "customer_email": "founder@ecomstore.pk",
+    "customer_name": "Hassan Raza",
+    "plan": "Pro",
+    "subject": "Want to cancel - too expensive",
+    "message": "I want to cancel my subscription. The product is good but $12/month is too much for my small business right now. Is there any way to get a discount or should I just cancel?",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "pricing_inquiry",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.4,
+    "escalate": true,
+    "tags": [
+      "pricing",
+      "churn-risk",
+      "discount"
+    ]
+  },
+  {
+    "ticket_id": "T015",
+    "channel": "whatsapp",
+    "customer_phone": "+923451239876",
+    "customer_name": "Zara Ahmed",
+    "plan": "Pro",
+    "message": "I accidentally deleted a message. can i get it back?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Go to Archive \u00e2\u2020\u2019 Trash \u00e2\u2020\u2019 find the message \u00e2\u2020\u2019 Restore. Available for 30 days.",
+    "sentiment_score": 0.55,
+    "escalate": false,
+    "tags": [
+      "deleted-message",
+      "trash",
+      "recovery"
+    ]
+  },
+  {
+    "ticket_id": "T016",
+    "channel": "email",
+    "customer_email": "cto@techventure.io",
+    "customer_name": "Lena Kovacs",
+    "plan": "Business",
+    "subject": "GDPR - need data deletion confirmation",
+    "message": "Per GDPR Article 17, we are requesting deletion of all data associated with our account. Please confirm the deletion process and provide written confirmation once complete. If you fail to comply within 30 days, we will be forced to file a complaint with our national data protection authority.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "legal_threat",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.3,
+    "escalate": true,
+    "tags": [
+      "gdpr",
+      "legal",
+      "data-deletion"
+    ]
+  },
+  {
+    "ticket_id": "T017",
+    "channel": "web_form",
+    "customer_email": "new.user@personal.com",
+    "customer_name": "Sam Lee",
+    "plan": "Free",
+    "subject": "How do I add the form widget to WordPress?",
+    "message": "I want to add the PingNest web form to my WordPress site. I found the embed code but I'm not sure where to paste it in WordPress. Can you help?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "In WordPress: Appearance \u00e2\u2020\u2019 Theme Editor \u00e2\u2020\u2019 paste before </body> in footer.php. Or use a plugin like Header Footer Code Manager to inject the script sitewide.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "web-form",
+      "wordpress",
+      "setup"
+    ]
+  },
+  {
+    "ticket_id": "T018",
+    "channel": "whatsapp",
+    "customer_phone": "+16175550192",
+    "customer_name": "David Chen",
+    "plan": "Business",
+    "message": "team member left our company. how do i reassign their messages",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 Team \u00e2\u2020\u2019 [Member Name] \u00e2\u2020\u2019 Reassign All Messages. Choose new assignee.",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "team",
+      "reassign",
+      "offboarding"
+    ]
+  },
+  {
+    "ticket_id": "T019",
+    "channel": "email",
+    "customer_email": "frustrated@creative.studio",
+    "customer_name": "Nina Patel",
+    "plan": "Pro",
+    "subject": "This is ridiculous - missed client deadline",
+    "message": "I missed a client deadline because PingNest didn't notify me about their email for 6 hours. This is the third time in two weeks this has happened. I'm seriously considering cancelling. This is completely unacceptable for a paid product. What are you going to do about this?",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "negative_sentiment",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.18,
+    "escalate": true,
+    "tags": [
+      "notification-delay",
+      "churn-risk",
+      "repeat-issue"
+    ]
+  },
+  {
+    "ticket_id": "T020",
+    "channel": "whatsapp",
+    "customer_phone": "+923331112233",
+    "customer_name": "Bilal Akhtar",
+    "plan": "Free",
+    "message": "can free plan reply to messages",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Free plan is read-only. Replies require Pro ($12/mo) or Business ($39/mo).",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "free-plan",
+      "features",
+      "upgrade"
+    ]
+  },
+  {
+    "ticket_id": "T021",
+    "channel": "email",
+    "customer_email": "george.w@finance-firm.com",
+    "customer_name": "George Williams",
+    "plan": "Business",
+    "subject": "PingNest very slow loading",
+    "message": "The app has been extremely slow for the past hour. The loading spinner appears and it takes 30-40 seconds to load my inbox. Our whole team is affected. We're on Business plan. Please fix urgently.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Hard refresh (Ctrl+Shift+R). Check status.pingnest.io for outages. Try different browser. Clear cache. If affecting whole team, likely a status issue \u00e2\u20ac\u201d monitor status page.",
+    "sentiment_score": 0.4,
+    "escalate": false,
+    "tags": [
+      "performance",
+      "slow",
+      "business-plan"
+    ]
+  },
+  {
+    "ticket_id": "T022",
+    "channel": "whatsapp",
+    "customer_phone": "+44787654321",
+    "customer_name": "Sophie Turner",
+    "plan": "Pro",
+    "message": "can i get sms alerts for urgent messages?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "SMS alerts are Business plan only. Settings \u00e2\u2020\u2019 Notifications \u00e2\u2020\u2019 SMS Fallback. User is on Pro \u00e2\u20ac\u201d mention upgrade to Business.",
+    "sentiment_score": 0.7,
+    "escalate": false,
+    "tags": [
+      "sms",
+      "notifications",
+      "plan-limit"
+    ]
+  },
+  {
+    "ticket_id": "T023",
+    "channel": "web_form",
+    "customer_email": "sue.walker@enterprise.co.uk",
+    "customer_name": "Sue Walker",
+    "plan": "Business",
+    "subject": "I want to sue PingNest for data loss",
+    "message": "Last month PingNest lost 3 weeks of my archived messages. These were critical business communications. I have already spoken to my attorney and we are prepared to take legal action if this is not resolved with appropriate compensation within 7 days.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "legal_threat",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.08,
+    "escalate": true,
+    "tags": [
+      "legal-threat",
+      "data-loss",
+      "attorney",
+      "urgent"
+    ]
+  },
+  {
+    "ticket_id": "T024",
+    "channel": "email",
+    "customer_email": "marco.b@digitalmktg.it",
+    "customer_name": "Marco Bianchi",
+    "plan": "Pro",
+    "subject": "How do I set quiet hours?",
+    "message": "Hi, I keep getting PingNest notifications at midnight which is waking me up. How do I set it to not notify me between 10pm and 8am?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 Notifications \u00e2\u2020\u2019 Focus Hours \u00e2\u2020\u2019 set quiet hours 10pm\u00e2\u20ac\u201c8am.",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "notifications",
+      "quiet-hours",
+      "focus-mode"
+    ]
+  },
+  {
+    "ticket_id": "T025",
+    "channel": "whatsapp",
+    "customer_phone": "+971501234567",
+    "customer_name": "Ahmed Al-Rashid",
+    "plan": "Business",
+    "message": "how many channels can we add on business plan",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Business plan = unlimited channels.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "business-plan",
+      "channels",
+      "limits"
+    ]
+  },
+  {
+    "ticket_id": "T026",
+    "channel": "email",
+    "customer_email": "jessica.r@remoteteam.com",
+    "customer_name": "Jessica Rodriguez",
+    "plan": "Free",
+    "subject": "Trial for Pro plan?",
+    "message": "Is there a free trial available for the Pro plan? I want to test the reply feature before committing to paying.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Yes \u00e2\u20ac\u201d 14-day free trial, no credit card required. Start at app.pingnest.io/trial.",
+    "sentiment_score": 0.8,
+    "escalate": false,
+    "tags": [
+      "trial",
+      "pro-plan",
+      "upgrade"
+    ]
+  },
+  {
+    "ticket_id": "T027",
+    "channel": "whatsapp",
+    "customer_phone": "+923109998877",
+    "customer_name": "Ayesha Malik",
+    "plan": "Pro",
+    "message": "my google workspace gmail not connecting. it says unauthorized",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Google Workspace admin needs to allow PingNest in Google Admin Console \u00e2\u2020\u2019 Security \u00e2\u2020\u2019 API Controls \u00e2\u2020\u2019 Trusted Apps. Ask their IT admin.",
+    "sentiment_score": 0.5,
+    "escalate": false,
+    "tags": [
+      "gmail",
+      "google-workspace",
+      "oauth",
+      "enterprise"
+    ]
+  },
+  {
+    "ticket_id": "T028",
+    "channel": "web_form",
+    "customer_email": "dan.h@smallbiz.net",
+    "customer_name": "Dan Hughes",
+    "plan": "Pro",
+    "subject": "Is Discord integration available?",
+    "message": "Do you support Discord? We use it heavily for client communication and would love to see it in PingNest.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Discord is on the roadmap for Q3 2026. Not available yet. Suggest they check the roadmap/changelog.",
+    "sentiment_score": 0.7,
+    "escalate": false,
+    "tags": [
+      "discord",
+      "feature-request",
+      "roadmap"
+    ]
+  },
+  {
+    "ticket_id": "T029",
+    "channel": "email",
+    "customer_email": "patricia.o@lawfirm.com",
+    "customer_name": "Patricia O'Brien",
+    "plan": "Business",
+    "subject": "Data residency in EU required",
+    "message": "Our firm is based in the EU and we are required by law to have all data processed and stored within the EU. Can you confirm that PingNest stores our data only in EU data centers? We need a written guarantee for our compliance records.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "legal_threat",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.5,
+    "escalate": true,
+    "tags": [
+      "data-residency",
+      "eu",
+      "compliance",
+      "legal"
+    ]
+  },
+  {
+    "ticket_id": "T030",
+    "channel": "whatsapp",
+    "customer_phone": "+15105553456",
+    "customer_name": "Kevin Park",
+    "plan": "Free",
+    "message": "app not loading at all. white screen",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Hard refresh Ctrl+Shift+R. Clear browser cache. Try different browser. Check status.pingnest.io.",
+    "sentiment_score": 0.45,
+    "escalate": false,
+    "tags": [
+      "app-crash",
+      "white-screen",
+      "performance"
+    ]
+  },
+  {
+    "ticket_id": "T031",
+    "channel": "email",
+    "customer_email": "recurring@techsales.com",
+    "customer_name": "Mark Stevens",
+    "plan": "Business",
+    "subject": "Re: Previous ticket TK-892 still not resolved",
+    "message": "I contacted support 5 days ago about WhatsApp messages not syncing (ticket TK-892) and the issue was never resolved. The workaround your team suggested didn't work. This has now affected our sales team for a full week and we are losing leads. I need this escalated immediately.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "negative_sentiment",
+    "escalate_to": "James Okafor",
+    "sentiment_score": 0.2,
+    "escalate": true,
+    "tags": [
+      "whatsapp",
+      "repeat-contact",
+      "escalation",
+      "sales-impact"
+    ]
+  },
+  {
+    "ticket_id": "T032",
+    "channel": "whatsapp",
+    "customer_phone": "+923456789012",
+    "customer_name": "Imran Qureshi",
+    "plan": "Pro",
+    "message": "how do i see all messages from one person across email and whatsapp",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Click the contact name \u00e2\u2020\u2019 Contact Timeline view shows all messages across all channels in order.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "cross-channel",
+      "contact-timeline",
+      "history"
+    ]
+  },
+  {
+    "ticket_id": "T033",
+    "channel": "web_form",
+    "customer_email": "startup.cfo@venture.co",
+    "customer_name": "Anna Johansson",
+    "plan": "Pro",
+    "subject": "Annual billing and invoice for accounting",
+    "message": "We want to switch to annual billing and need proper invoices for our accounting. Is annual billing available on Pro? And can you generate invoices with our company name and VAT number?",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "pricing_inquiry",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.7,
+    "escalate": true,
+    "tags": [
+      "billing",
+      "annual",
+      "invoice",
+      "pricing"
+    ]
+  },
+  {
+    "ticket_id": "T034",
+    "channel": "email",
+    "customer_email": "maria.s@creative.design",
+    "customer_name": "Maria Santos",
+    "plan": "Pro",
+    "subject": "Priority rule not working",
+    "message": "I set up a priority rule so that any email from @myclient.com is marked Urgent, but their messages keep showing as Low Priority. I've checked the rule and it looks correct. Can you help debug this?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check if there's a conflicting lower-priority rule. Rules apply in order \u00e2\u20ac\u201d higher rules override lower ones. Also verify the domain format: should be @myclient.com not myclient.com. Try recreating the rule.",
+    "sentiment_score": 0.5,
+    "escalate": false,
+    "tags": [
+      "priority-rules",
+      "categorization",
+      "bug"
+    ]
+  },
+  {
+    "ticket_id": "T035",
+    "channel": "whatsapp",
+    "customer_phone": "+8613912345678",
+    "customer_name": "Li Wei",
+    "plan": "Business",
+    "message": "agent please",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "human_requested",
+    "sentiment_score": 0.5,
+    "escalate": true,
+    "tags": [
+      "human-requested"
+    ]
+  },
+  {
+    "ticket_id": "T036",
+    "channel": "email",
+    "customer_email": "josh.m@podcast.fm",
+    "customer_name": "Josh Martinez",
+    "plan": "Free",
+    "subject": "How to delete my account",
+    "message": "Hi, I want to permanently delete my PingNest account and all associated data. How do I do this?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 Account \u00e2\u2020\u2019 Delete Account \u00e2\u2020\u2019 confirm with password. All data purged within 30 days.",
+    "sentiment_score": 0.5,
+    "escalate": false,
+    "tags": [
+      "account-deletion",
+      "data-deletion",
+      "churn"
+    ]
+  },
+  {
+    "ticket_id": "T037",
+    "channel": "web_form",
+    "customer_email": "b2b.sales@distributor.com",
+    "customer_name": "Robert Kim",
+    "plan": "Free",
+    "subject": "Enterprise pricing for 50 users",
+    "message": "We're looking at rolling out PingNest to our entire sales team of 50 people. What would the enterprise pricing look like? Do you offer volume discounts?",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "pricing_inquiry",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.8,
+    "escalate": true,
+    "tags": [
+      "enterprise",
+      "pricing",
+      "volume-discount"
+    ]
+  },
+  {
+    "ticket_id": "T038",
+    "channel": "email",
+    "customer_email": "thomas.g@agencywork.eu",
+    "customer_name": "Thomas Green",
+    "plan": "Pro",
+    "subject": "WhatsApp voice messages",
+    "message": "Do you transcribe WhatsApp voice messages? I receive a lot of voice notes from clients and it would be very useful to have them transcribed in PingNest.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "WhatsApp voice message transcription is on the roadmap for Q3 2026. Not yet available \u00e2\u20ac\u201d manual transcription needed for now.",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "whatsapp",
+      "voice-messages",
+      "transcription",
+      "feature-request"
+    ]
+  },
+  {
+    "ticket_id": "T039",
+    "channel": "whatsapp",
+    "customer_phone": "+923006543210",
+    "customer_name": "Sana Mirza",
+    "plan": "Pro",
+    "message": "changed google password now gmail not working",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Google password change invalidates OAuth token. Reconnect Gmail: Settings \u00e2\u2020\u2019 Integrations \u00e2\u2020\u2019 Gmail \u00e2\u2020\u2019 Reconnect \u00e2\u2020\u2019 sign in again.",
+    "sentiment_score": 0.55,
+    "escalate": false,
+    "tags": [
+      "gmail",
+      "oauth",
+      "password-change"
+    ]
+  },
+  {
+    "ticket_id": "T040",
+    "channel": "email",
+    "customer_email": "cross.channel@example.com",
+    "customer_name": "Emma Johnson",
+    "plan": "Pro",
+    "subject": "Started on WhatsApp, following up by email",
+    "message": "Hi, I messaged you on WhatsApp yesterday about Gmail sync issues but didn't get a resolution. I'm following up here by email. The issue is that my Gmail stopped syncing 3 days ago despite reconnecting multiple times.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check customer history for prior WhatsApp ticket. Acknowledge cross-channel contact. Gmail reconnect multiple failures may indicate Google Workspace admin restriction or OAuth scope issue. Escalate to James Okafor for deep technical investigation if basic reconnect fails.",
+    "sentiment_score": 0.4,
+    "escalate": false,
+    "tags": [
+      "cross-channel",
+      "gmail",
+      "sync",
+      "repeat-contact"
+    ]
+  },
+  {
+    "ticket_id": "T041",
+    "channel": "whatsapp",
+    "customer_phone": "+447912345678",
+    "customer_name": "Oliver Brown",
+    "plan": "Business",
+    "message": "person please. urgent",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "human_requested",
+    "sentiment_score": 0.4,
+    "escalate": true,
+    "tags": [
+      "human-requested",
+      "urgent"
+    ]
+  },
+  {
+    "ticket_id": "T042",
+    "channel": "web_form",
+    "customer_email": "payment.fail@startup.io",
+    "customer_name": "Luke Davidson",
+    "plan": "Pro",
+    "subject": "Card declined but I was still charged",
+    "message": "My credit card was showing as declined in PingNest settings, but I still see a $12 charge on my bank statement. I'd like a refund for the failed charge.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "refund_request",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.35,
+    "escalate": true,
+    "tags": [
+      "refund",
+      "billing",
+      "payment-failure"
+    ]
+  },
+  {
+    "ticket_id": "T043",
+    "channel": "email",
+    "customer_email": "techie.user@devshop.com",
+    "customer_name": "Arun Krishnan",
+    "plan": "Business",
+    "subject": "Webhook support for message events?",
+    "message": "Hi, we're integrating PingNest with our internal CRM. Does PingNest support outbound webhooks? Specifically, can we get a webhook fired when a new message arrives or when a message is categorized?",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "knowledge_gap",
+    "escalate_to": "James Okafor",
+    "sentiment_score": 0.7,
+    "escalate": true,
+    "tags": [
+      "api",
+      "webhooks",
+      "technical",
+      "business-plan"
+    ]
+  },
+  {
+    "ticket_id": "T044",
+    "channel": "whatsapp",
+    "customer_phone": "+27821234567",
+    "customer_name": "Sipho Dlamini",
+    "plan": "Free",
+    "message": "is there 14 day trial",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Yes \u00e2\u20ac\u201d 14-day free trial for Pro, no credit card required. Start at app.pingnest.io/trial.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "trial",
+      "free-trial",
+      "upgrade"
+    ]
+  },
+  {
+    "ticket_id": "T045",
+    "channel": "email",
+    "customer_email": "manager@callcenter.co",
+    "customer_name": "Wendy Foster",
+    "plan": "Business",
+    "subject": "Team member can't see assigned messages",
+    "message": "I assigned 20 messages to a new team member (just added yesterday) but they say they can't see the Assigned to Me section. I've checked their role and they're set as Member. What's going wrong?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "New team members sometimes need to log out and back in after first assignment for the inbox to refresh. Also verify they accepted the invite email. Check Settings \u00e2\u2020\u2019 Team \u00e2\u2020\u2019 confirm status shows 'Active' not 'Invited'.",
+    "sentiment_score": 0.55,
+    "escalate": false,
+    "tags": [
+      "team",
+      "assignments",
+      "business-plan",
+      "bug"
+    ]
+  },
+  {
+    "ticket_id": "T046",
+    "channel": "whatsapp",
+    "customer_phone": "+34612345678",
+    "customer_name": "Elena Garcia",
+    "plan": "Pro",
+    "message": "messages from 2 weeks ago missing from inbox",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check Archive \u00e2\u2020\u2019 All Messages (remove date filter). Inbox shows last 30 days by default. Messages are not deleted \u00e2\u20ac\u201d adjust the date range filter to find older messages.",
+    "sentiment_score": 0.45,
+    "escalate": false,
+    "tags": [
+      "missing-messages",
+      "archive",
+      "filters"
+    ]
+  },
+  {
+    "ticket_id": "T047",
+    "channel": "web_form",
+    "customer_email": "startup.founder@techco.sg",
+    "customer_name": "Wei Liang",
+    "plan": "Business",
+    "subject": "I demand a refund - product not as advertised",
+    "message": "Your website advertises real-time sync but messages take 5-10 minutes to appear. This is not real-time. I want a full refund for the 3 months I've been paying for a product that doesn't deliver what was promised.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "refund_request",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.15,
+    "escalate": true,
+    "tags": [
+      "refund",
+      "product-complaint",
+      "sync-delay",
+      "angry"
+    ]
+  },
+  {
+    "ticket_id": "T048",
+    "channel": "email",
+    "customer_email": "freelancer99@gmail.com",
+    "customer_name": "Chris Taylor",
+    "plan": "Free",
+    "subject": "How many emails can I read on free plan?",
+    "message": "Hi, I'm on the free plan. Is there a limit on how many emails I can see? I have about 600 emails in my Gmail inbox.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Free plan limit is 500 messages/month. With 600 emails you may hit the limit. Recommend Pro (unlimited messages) or describe what happens when limit is hit.",
+    "sentiment_score": 0.7,
+    "escalate": false,
+    "tags": [
+      "free-plan",
+      "limits",
+      "messages"
+    ]
+  },
+  {
+    "ticket_id": "T049",
+    "channel": "whatsapp",
+    "customer_phone": "+919876543210",
+    "customer_name": "Ravi Patel",
+    "plan": "Pro",
+    "message": "slack integration when? been waiting",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Slack is in Beta. Enterprise Grid DMs not yet syncing (ETA Q2 2026). Check Settings \u00e2\u2020\u2019 Integrations for Beta opt-in option.",
+    "sentiment_score": 0.45,
+    "escalate": false,
+    "tags": [
+      "slack",
+      "beta",
+      "feature-request"
+    ]
+  },
+  {
+    "ticket_id": "T050",
+    "channel": "email",
+    "customer_email": "chaos.test@example.com",
+    "customer_name": "Jordan Blake",
+    "plan": "Pro",
+    "subject": "Using PingNest via WhatsApp and email - am I one account?",
+    "message": "Hi, I contact you both from this email address (jordan.blake@example.com) and from my WhatsApp number +1-555-0172. I want to make sure my support history is combined. Are these linked in your system or do you see me as two different customers?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check if customer identifiers are linked. If not, explain that they can be merged via Contacts. PingNest auto-matches with ~95% accuracy after 2 weeks, or manually merge: Contacts \u00e2\u2020\u2019 search \u00e2\u2020\u2019 Merge Contacts.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "cross-channel",
+      "identity",
+      "account-linking"
+    ]
+  },
+  {
+    "ticket_id": "T051",
+    "channel": "whatsapp",
+    "customer_phone": "+12025550178",
+    "customer_name": "Patricia Williams",
+    "plan": "Business",
+    "message": "my lawyer says your terms of service violate consumer protection laws",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "legal_threat",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.1,
+    "escalate": true,
+    "tags": [
+      "legal-threat",
+      "lawyer",
+      "terms-of-service"
+    ]
+  },
+  {
+    "ticket_id": "T052",
+    "channel": "web_form",
+    "customer_email": "it.admin@hospital.org",
+    "customer_name": "Dr. Frank Mueller",
+    "plan": "Business",
+    "subject": "HIPAA compliance requirements",
+    "message": "We are a healthcare organization evaluating PingNest. Does your platform offer a BAA (Business Associate Agreement) for HIPAA compliance? This is a hard requirement for us before we can proceed.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "legal_threat",
+    "escalate_to": "Sarah Chen",
+    "sentiment_score": 0.6,
+    "escalate": true,
+    "tags": [
+      "hipaa",
+      "legal",
+      "compliance",
+      "healthcare",
+      "baa"
+    ]
+  },
+  {
+    "ticket_id": "T053",
+    "channel": "email",
+    "customer_email": "startup.ops@mycompany.co",
+    "customer_name": "Tanya Robinson",
+    "plan": "Pro",
+    "subject": "Summary digest instead of per-message notifications",
+    "message": "I'm getting overwhelmed by per-message notifications. Is there a way to get a summary every hour instead of individual alerts for each message?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings \u00e2\u2020\u2019 Notifications \u00e2\u2020\u2019 Summary Mode \u00e2\u2020\u2019 set to hourly digest.",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "notifications",
+      "digest-mode",
+      "settings"
+    ]
+  },
+  {
+    "ticket_id": "T054",
+    "channel": "whatsapp",
+    "customer_phone": "+351912345678",
+    "customer_name": "Paulo Ferreira",
+    "plan": "Free",
+    "message": "real person please, not a bot",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "human_requested",
+    "sentiment_score": 0.45,
+    "escalate": true,
+    "tags": [
+      "human-requested"
+    ]
+  },
+  {
+    "ticket_id": "T055",
+    "channel": "email",
+    "customer_email": "vip.client@enterprise-corp.com",
+    "customer_name": "Jennifer Walsh",
+    "plan": "Business",
+    "subject": "Support response time on Business plan",
+    "message": "What is the guaranteed first response time for Business plan customers? We're in contract negotiations and need to know the exact SLA commitments.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Business plan SLA: First response 2 hours, Resolution 8 hours. Documented in company-profile.",
+    "sentiment_score": 0.7,
+    "escalate": false,
+    "tags": [
+      "sla",
+      "business-plan",
+      "enterprise",
+      "response-time"
+    ]
+  },
+  {
+    "ticket_id": "T056",
+    "channel": "web_form",
+    "customer_email": "nina.p@startupco.io",
+    "customer_name": "Nina Patel",
+    "plan": "Free",
+    "subject": "Messages disappeared from inbox",
+    "message": "Hi, several messages that were in my PingNest inbox yesterday are now gone. I did not delete them. Where did they go? I need them for a project.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check Trash folder \u2014 messages auto-archive after 30 days on Free plan. Go to Trash and restore.",
+    "sentiment_score": 0.5,
+    "escalate": false,
+    "tags": [
+      "missing-messages",
+      "trash",
+      "free-plan"
+    ]
+  },
+  {
+    "ticket_id": "T057",
+    "channel": "web_form",
+    "customer_email": "dan.o@retailbrand.com",
+    "customer_name": "Daniel Osei",
+    "plan": "Pro",
+    "subject": "Notifications are delayed by 10-15 minutes",
+    "message": "We are getting our customer notifications delayed by 10 to 15 minutes. This is causing us to miss time-sensitive messages. Is there a way to fix this or is there an outage?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Check Settings > Notifications > Delivery Speed. Pro plan supports real-time. If delays persist, check status.pingnest.io. Could be webhook queue backup \u2014 toggle off/on.",
+    "sentiment_score": 0.45,
+    "escalate": false,
+    "tags": [
+      "notifications",
+      "delay",
+      "pro-plan",
+      "performance"
+    ]
+  },
+  {
+    "ticket_id": "T058",
+    "channel": "web_form",
+    "customer_email": "lena.f@mediagency.eu",
+    "customer_name": "Lena Fischer",
+    "plan": "Business",
+    "subject": "How do I export all my message data?",
+    "message": "I need to export all our message history for compliance archiving. How do I download a full data export from PingNest? We are on Business plan.",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings > Account > Export Data > select date range > Download CSV/JSON. Business plan includes full export history.",
+    "sentiment_score": 0.75,
+    "escalate": false,
+    "tags": [
+      "data-export",
+      "compliance",
+      "business-plan"
+    ]
+  },
+  {
+    "ticket_id": "T059",
+    "channel": "web_form",
+    "customer_email": "raj.m@devstudio.in",
+    "customer_name": "Raj Mehta",
+    "plan": "Pro",
+    "subject": "Webhook setup for incoming messages",
+    "message": "I want to set up a webhook so that when a new message arrives in PingNest, my backend system gets notified. Where do I configure this and what is the payload format?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Settings > Integrations > Webhooks > Add Webhook URL. Payload format: POST JSON with message_id, channel, content, timestamp.",
+    "sentiment_score": 0.8,
+    "escalate": false,
+    "tags": [
+      "webhook",
+      "api",
+      "integration",
+      "developer"
+    ]
+  },
+  {
+    "ticket_id": "T060",
+    "channel": "web_form",
+    "customer_email": "carol.b@nonprofit.org",
+    "customer_name": "Carol Barnes",
+    "plan": "Free",
+    "subject": "What is the message limit on Free plan?",
+    "message": "I keep getting a warning that I am approaching my message limit. What exactly is the limit on Free plan? And what happens when I hit it \u2014 do messages stop or do I get charged?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Free plan: 500 messages/month. At limit, new incoming messages are queued but not lost. Upgrade to Pro ($12/mo) for 5,000 messages. No automatic charges.",
+    "sentiment_score": 0.65,
+    "escalate": false,
+    "tags": [
+      "free-plan",
+      "limits",
+      "messages"
+    ]
+  },
+  {
+    "ticket_id": "T061",
+    "channel": "web_form",
+    "customer_email": "pierre.d@ecommerce.fr",
+    "customer_name": "Pierre Dubois",
+    "plan": "Pro",
+    "subject": "When will Telegram integration be available?",
+    "message": "I have been waiting for Telegram channel support for months. Our customer base is heavily on Telegram. Is this on your roadmap? When can we expect it?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Telegram integration is on the roadmap for Q4 2026. Currently in planning phase. Discord ships Q3 2026 first. Resolve with roadmap date \u2014 do not escalate.",
+    "sentiment_score": 0.55,
+    "escalate": false,
+    "tags": [
+      "telegram",
+      "roadmap",
+      "feature-request",
+      "integration"
+    ]
+  },
+  {
+    "ticket_id": "T062",
+    "channel": "web_form",
+    "customer_email": "marcus.w@logistics.de",
+    "customer_name": "Marcus Weber",
+    "plan": "Business",
+    "subject": "I want to speak to a real person",
+    "message": "I have submitted three support tickets this week and none of them have been resolved. I am extremely frustrated. I do not want to deal with an AI or a bot. I need to speak to an actual human support agent right now.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "human_requested",
+    "escalate_to": "James Okafor",
+    "sentiment_score": 0.25,
+    "escalate": true,
+    "tags": [
+      "human-requested",
+      "frustrated",
+      "negative-sentiment",
+      "business-plan"
+    ]
+  },
+  {
+    "ticket_id": "T063",
+    "channel": "web_form",
+    "customer_email": "yuki.t@fashion.jp",
+    "customer_name": "Yuki Tanaka",
+    "plan": "Pro",
+    "subject": "PingNest is completely useless - 3 days of downtime",
+    "message": "This is absolutely RIDICULOUS. We have had connection failures for THREE DAYS in a row and your support team has done nothing. Our customers are complaining and we are losing business. This platform is completely USELESS. Fix this NOW or we are cancelling.",
+    "expected_action": "escalate",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "escalation_reason": "negative_sentiment",
+    "escalate_to": "James Okafor",
+    "sentiment_score": 0.1,
+    "escalate": true,
+    "tags": [
+      "negative-sentiment",
+      "angry",
+      "outage",
+      "cancellation-risk"
+    ]
+  },
+  {
+    "ticket_id": "T064",
+    "channel": "web_form",
+    "customer_email": "ali.k@techfirm.ae",
+    "customer_name": "Ali Karimi",
+    "plan": "Business",
+    "subject": "Can I set up multiple separate workspaces?",
+    "message": "We manage customer support for three different brands. Can we create three separate workspaces in one PingNest account, each with their own inbox, team, and settings? Or do we need three separate accounts?",
+    "expected_action": "resolve",
+    "expected_tool_sequence": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "resolution_hint": "Business plan supports multiple workspaces. Settings > Workspaces > Create New Workspace. Each workspace has independent inbox, team members, and channel settings.",
+    "sentiment_score": 0.8,
+    "escalate": false,
+    "tags": [
+      "workspaces",
+      "business-plan",
+      "multi-brand",
+      "setup"
+    ]
+  }
+]

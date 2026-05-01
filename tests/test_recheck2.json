@@ -1,0 +1,60 @@
+[
+  {
+    "ticket_id": "T009",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 24.8,
+    "correct": true
+  },
+  {
+    "ticket_id": "T031",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 13.6,
+    "correct": true
+  },
+  {
+    "ticket_id": "T043",
+    "expected_escalate": true,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 25.0,
+    "correct": false
+  },
+  {
+    "ticket_id": "T049",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 12.5,
+    "correct": true
+  }
+]

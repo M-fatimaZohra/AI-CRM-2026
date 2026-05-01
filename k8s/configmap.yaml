@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fte-config
+  namespace: customer-success-fte
+data:
+  ENVIRONMENT: "production"
+  LOG_LEVEL: "INFO"
+  DRY_RUN: "true"
+  # host.docker.internal reaches Docker Compose services from inside K8s pods (Docker Desktop only).
+  # Replace with K8s service names (fte-postgres-svc, fte-kafka-svc) when deploying to a real cluster.
+  POSTGRES_HOST: "host.docker.internal"
+  POSTGRES_PORT: "5432"
+  POSTGRES_DB: "fte_db"
+  POSTGRES_USER: "postgres"
+  KAFKA_BOOTSTRAP_SERVERS: "host.docker.internal:9092"
+  TWILIO_WHATSAPP_NUMBER: "whatsapp:+14155238886"
+  GMAIL_ENABLED: "true"
+  WHATSAPP_ENABLED: "true"
+  WEBFORM_ENABLED: "true"
+  MAX_EMAIL_LENGTH: "2000"
+  MAX_WHATSAPP_LENGTH: "1600"
+  MAX_WEBFORM_LENGTH: "1000"

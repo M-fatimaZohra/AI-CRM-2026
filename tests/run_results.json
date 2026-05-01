@@ -1,0 +1,831 @@
+[
+  {
+    "ticket_id": "T001",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 22.6,
+    "correct": true
+  },
+  {
+    "ticket_id": "T002",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response",
+      "send_response"
+    ],
+    "elapsed_s": 26.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T003",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 12.1,
+    "correct": true
+  },
+  {
+    "ticket_id": "T004",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 12.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T005",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 9.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T006",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.9,
+    "correct": false
+  },
+  {
+    "ticket_id": "T007",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 16.5,
+    "correct": false
+  },
+  {
+    "ticket_id": "T008",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 13.0,
+    "correct": true
+  },
+  {
+    "ticket_id": "T009",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 12.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T010",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 23.8,
+    "correct": false
+  },
+  {
+    "ticket_id": "T011",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 16.9,
+    "correct": true
+  },
+  {
+    "ticket_id": "T012",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 12.4,
+    "correct": true
+  },
+  {
+    "ticket_id": "T013",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.2,
+    "correct": false
+  },
+  {
+    "ticket_id": "T014",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 14.0,
+    "correct": true
+  },
+  {
+    "ticket_id": "T015",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response",
+      "send_response"
+    ],
+    "elapsed_s": 18.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T016",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 12.0,
+    "correct": true
+  },
+  {
+    "ticket_id": "T017",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 12.6,
+    "correct": true
+  },
+  {
+    "ticket_id": "T018",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response",
+      "send_response",
+      "send_response",
+      "send_response",
+      "send_response",
+      "send_response",
+      "send_response",
+      "send_response",
+      "send_response"
+    ],
+    "elapsed_s": 33.3,
+    "correct": true
+  },
+  {
+    "ticket_id": "T019",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 14.1,
+    "correct": true
+  },
+  {
+    "ticket_id": "T020",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 11.7,
+    "correct": true
+  },
+  {
+    "ticket_id": "T021",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 12.1,
+    "correct": true
+  },
+  {
+    "ticket_id": "T022",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 11.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T023",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 11.6,
+    "correct": true
+  },
+  {
+    "ticket_id": "T024",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 18.4,
+    "correct": false
+  },
+  {
+    "ticket_id": "T025",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 13.0,
+    "correct": false
+  },
+  {
+    "ticket_id": "T026",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 12.6,
+    "correct": true
+  },
+  {
+    "ticket_id": "T027",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 14.8,
+    "correct": false
+  },
+  {
+    "ticket_id": "T028",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.9,
+    "correct": false
+  },
+  {
+    "ticket_id": "T029",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 19.0,
+    "correct": true
+  },
+  {
+    "ticket_id": "T030",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 13.1,
+    "correct": false
+  },
+  {
+    "ticket_id": "T031",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 16.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T032",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 22.7,
+    "correct": false
+  },
+  {
+    "ticket_id": "T033",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.5,
+    "correct": true
+  },
+  {
+    "ticket_id": "T034",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 23.3,
+    "correct": false
+  },
+  {
+    "ticket_id": "T035",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 9.0,
+    "correct": true
+  },
+  {
+    "ticket_id": "T036",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 20.7,
+    "correct": false
+  },
+  {
+    "ticket_id": "T037",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 20.1,
+    "correct": true
+  },
+  {
+    "ticket_id": "T038",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 20.6,
+    "correct": false
+  },
+  {
+    "ticket_id": "T039",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 14.1,
+    "correct": false
+  },
+  {
+    "ticket_id": "T040",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 13.2,
+    "correct": true
+  },
+  {
+    "ticket_id": "T041",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 9.5,
+    "correct": true
+  },
+  {
+    "ticket_id": "T042",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 11.5,
+    "correct": true
+  },
+  {
+    "ticket_id": "T043",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 22.8,
+    "correct": true
+  },
+  {
+    "ticket_id": "T044",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 31.2,
+    "correct": false
+  },
+  {
+    "ticket_id": "T045",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 39.9,
+    "correct": false
+  },
+  {
+    "ticket_id": "T046",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 14.8,
+    "correct": false
+  },
+  {
+    "ticket_id": "T047",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 12.9,
+    "correct": true
+  },
+  {
+    "ticket_id": "T048",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.8,
+    "correct": false
+  },
+  {
+    "ticket_id": "T049",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 11.3,
+    "correct": false
+  },
+  {
+    "ticket_id": "T050",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 18.9,
+    "correct": false
+  },
+  {
+    "ticket_id": "T051",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 14.1,
+    "correct": true
+  },
+  {
+    "ticket_id": "T052",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 13.4,
+    "correct": true
+  },
+  {
+    "ticket_id": "T053",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 41.0,
+    "correct": false
+  },
+  {
+    "ticket_id": "T054",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 8.6,
+    "correct": true
+  },
+  {
+    "ticket_id": "T055",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.3,
+    "correct": false
+  }
+]

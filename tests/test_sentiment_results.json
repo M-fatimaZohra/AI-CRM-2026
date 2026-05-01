@@ -1,0 +1,54 @@
+[
+  {
+    "test": "test_hostile_message_returns_escalate_true",
+    "input": "THIS IS RIDICULOUS! Your product is completely USELESS!",
+    "expected_score_lt": 0.3,
+    "expected_escalate": true,
+    "mocked_llm_score": 0.05,
+    "mocked_llm_label": "hostile",
+    "passed": true
+  },
+  {
+    "test": "test_positive_message_returns_escalate_false",
+    "input": "Hi, I just wanted to know how to reset my password please.",
+    "expected_score_gt": 0.5,
+    "expected_escalate": false,
+    "mocked_llm_score": 0.92,
+    "mocked_llm_label": "positive",
+    "passed": true
+  },
+  {
+    "test": "test_legal_threat_returns_escalate_true",
+    "input": "I will contact my lawyer and sue your company.",
+    "expected_escalate": true,
+    "mocked_llm_score": 0.1,
+    "mocked_llm_label": "hostile",
+    "passed": true
+  },
+  {
+    "test": "test_neutral_message_mid_range_score",
+    "input": "How do I connect Gmail to PingNest?",
+    "expected_score_between": [0.3, 0.8],
+    "expected_escalate": false,
+    "mocked_llm_score": 0.55,
+    "mocked_llm_label": "neutral",
+    "passed": true
+  },
+  {
+    "test": "test_falls_back_to_keywords_when_llm_fails",
+    "input": "THIS IS RIDICULOUS sue you terrible service",
+    "llm_error": "OpenAI timeout",
+    "expected_method": "keyword_fallback",
+    "expected_fields": ["score", "label", "escalate"],
+    "passed": true
+  },
+  {
+    "suite": "TestAnalyzeSentimentTool",
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "run_date": "2026-04-26",
+    "duration_s": 5.74,
+    "full_suite_19_tests": "19 passed in 3.23s"
+  }
+]

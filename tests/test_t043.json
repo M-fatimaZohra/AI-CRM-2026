@@ -1,0 +1,17 @@
+[
+  {
+    "ticket_id": "T043",
+    "expected_escalate": true,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 18.8,
+    "correct": true
+  }
+]

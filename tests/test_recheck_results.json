@@ -1,0 +1,104 @@
+[
+  {
+    "ticket_id": "T025",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 20.4,
+    "correct": false
+  },
+  {
+    "ticket_id": "T028",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 17.2,
+    "correct": false
+  },
+  {
+    "ticket_id": "T038",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 22.1,
+    "correct": false
+  },
+  {
+    "ticket_id": "T046",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 12.2,
+    "correct": false
+  },
+  {
+    "ticket_id": "T048",
+    "expected_escalate": false,
+    "actual_escalate": true,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "escalate_to_human",
+      "send_response"
+    ],
+    "elapsed_s": 18.3,
+    "correct": false
+  },
+  {
+    "ticket_id": "T049",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 10.7,
+    "correct": true
+  },
+  {
+    "ticket_id": "T055",
+    "expected_escalate": false,
+    "actual_escalate": false,
+    "send_response_called": true,
+    "tools_called": [
+      "create_ticket",
+      "get_customer_history",
+      "search_knowledge_base",
+      "send_response"
+    ],
+    "elapsed_s": 13.2,
+    "correct": true
+  }
+]
